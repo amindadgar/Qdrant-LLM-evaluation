@@ -1,0 +1,5 @@
+nicegui==2.22.2
+ragas==0.3.1
+tc-hivemind-backend==1.4.5
+pandas
+pydantic==2.9.2
